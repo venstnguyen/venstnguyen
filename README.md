@@ -15,8 +15,11 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 My name is Steven and currently i'm a Senior at Colorado School of Mines ⛏️ with a discipline in Computer Science! 
+- **Core Stack:** Python, Java, TypeScript, FastAPI, LangGraph, React, PostgreSQL, Docker, Scikit-Learn
+- **Portfolio & Resume:** [venstnguyen.dev](https://venstnguyen.dev)
+- **Connect:** [LinkedIn](https://linkedin.com/in/steven-nguyen)
 
-Outside of programming and problem solving, I love to read, explore National Parks, play soccer, and baseball!
+Outside of programming and problem solving, I love to read, explore National Parks (I have been to 12 out of 63 so far!), play soccer, and baseball!
 
 ⚡ Fun facts:
   - If I was a block in Minecraft, I would be the Enchantment Table 
