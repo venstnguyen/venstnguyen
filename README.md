@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-My name is Steven and currently i'm a Senior at Colorado School of Mines ⛏️ with a discipline in Computer Science! 
+My name is Steven and I'm a recent Computer Science graduate from Colorado School of Mines ⛏️!
 - **Core Stack:** Python, Java, TypeScript, FastAPI, LangGraph, React, PostgreSQL, Docker, Scikit-Learn
 - **Portfolio & Resume:** [venstnguyen.dev](https://venstnguyen.dev)
 - **Connect:** [LinkedIn](https://linkedin.com/in/steven-nguyen)
